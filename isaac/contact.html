@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" href="logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile||Isaac</title>
+    <style>
+        body {
+            background-color: rgb(2, 2, 39);
+            color: white;
+            align-items: center;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            font-size: 30px;
+        }
+
+        #navbar {
+            height: 100px;
+            width: 100%;
+            margin-left: -10px;
+            background:linear-gradient(
+                rgb(17, 103, 109),
+                darkblue,
+                darkblue
+            ) ;
+            position: fixed;
+        }
+         .login2 {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            margin-left: 90px;
+            color: rgb(106, 150, 189);
+            background: url(prof.png);
+            background-size: cover;
+            
+        }
+
+        #logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: url(logo.png) center/cover; /* Shorthand for background and size */
+    margin-right: 90px;       /* Adds space between logo and first link */
+}
+
+        .link {
+    text-decoration: underline;
+    margin-right: 40px;       /* Reduced from 90px to fit better */
+    font-size: 24px;          /* Slightly smaller to prevent overflow */
+    color: aliceblue;
+    /* REMOVED: margin-top: -100px; - No longer needed! */
+}
+#links {
+    display: flex;            /* Turns the list into a flex container */
+    align-items: center;      /* Centers everything vertically */
+    justify-content: center; /* Centers everything horizontally */
+    height: 100%;             /* Fills the 100px height of the navbar */
+    margin: 0;                /* Removes default UL margin */
+    padding: 0;               /* Removes default UL padding */
+    list-style: none;         /* Removes bullet points */
+}
+
+        .login {
+            text-decoration: underline;
+            margin-left: 90px;
+            font-size: 30px;
+            color: rgb(106, 150, 189);
+            border-radius: 9px;
+        }
+        #content{
+            height: 700px;
+            width: 100%;
+            background-color: rgb(11, 1, 47);
+            margin-top: 110px;
+        }
+        #login{
+            display: none;
+            height: 350px;
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 9px;
+            box-shadow: 20px 30px 50px black;
+            transform: translate(100%,-35%);
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);               /* This creates the blur effect */
+    -webkit-backdrop-filter: blur(10px);
+        }
+        #close{
+            margin-left: 290px;
+            cursor: pointer;
+        }
+        #error{
+            display: none;
+            height: 350px;
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 9px;
+            box-shadow: 20px 30px 50px black;
+            transform: translate(100%,-35%);
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);               /* This creates the blur effect */
+    -webkit-backdrop-filter: blur(10px);
+        }
+        .social-buttons{
+    margin-top:20px;
+    width: 200px;
+    margin-left: 400px;
+    align-self: center;
+    align-items: center;
+    display: flex;
+}
+
+.social-btn{
+    display:flex;
+    padding:12px 20px;
+    margin:10px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.social-btn:hover{
+    transform:scale(1.1);
+}
+
+.linkedin{
+    background:linear-gradient(
+        #0077b5,
+        darkblue
+    );
+}
+
+.facebook{
+    background: linear-gradient(
+        darkblue,
+        blueviolet
+    );
+}
+
+.instagram{
+    background:linear-gradient(
+        #f09433,
+        #cc2366
+    );
+}
+
+.github{
+    background:linear-gradient(
+        darkblue,
+        black
+
+    );
+}
+#footer{
+    align-self: baseline;
+    height: 100px;
+    width: 100%;
+    background-color: #011725;
+    margin-top: 20px;
+    margin-bottom: -10px;
+    align-items: center;
+    text-align: center;
+    color: rgb(152, 152, 107);
+
+}
+.login3{
+    color: rgb(21, 21, 20);
+    background: linear-gradient(
+        blue,
+        yellow,
+        green
+    );
+
+}
+    </style>
+</head>
+
+<body>
+    <section id="navbar">
+
+        <ul id="links">
+            <div id="logo"></div>
+            <a href="inside.html" class="link">Home</a>
+            <a href="about.html" class="link" >About me</a>
+            <a href="contact.html" class="link">Contact me</a>
+             <button class="login2">..........</button>
+            <select onchange="changeLang()" class="login3">
+                <option value="en">English</option>
+                <option value="fr">French</option>
+                <option value="kin">Kinyarwanda</option>
+            </select>
+        </ul>
+    </section>
+
+    <section id="content">
+    <h1 style="color: green;"><u>Contact us!</u></h1>
+    <p>
+    If you need to contact me here are my social medias:
+    </p>
+<div class="social-buttons">
+    <a href="https://www.linkedin.com/in/nizeyimna-izibyose-isaac-276207410/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BWaknpF%2BnQHql12Ea9sV62g%3D%3D" target="_blank" class="social-btn linkedin">
+        LinkedIn
+    </a>
+
+    <a href="https://www.facebook.com/profile.php?id=100091035355106" target="_blank" class="social-btn facebook">
+        Facebook
+    </a>
+
+    <a href="https://www.instagram.com/laughter1_111/" target="_blank" class="social-btn instagram">
+        Instagram
+    </a>
+
+    <a href="https://github.com/laughterdev111" target="_blank" class="social-btn github">
+        GitHub
+    </a>
+</div>
+<p>Contact me also on:</p>
+<h2>Phone : </h2><p>+250 783 161 136</p>
+<h2>Email :</h2> isaacnizeyimnaizibyose@gmail.com / isaacnizebyose@outlook.com
+
+    </section>
+<section id="footer"><p>
+Made by laughterdev111@github.com on :<span id="date"></span>
+</section>
+
+</body>
+
+<script>
+    let login = document.getElementById('login');
+    let close =document.getElementById('close');
+    let trigger = document.getElementsByClassName('login');
+    let goin = document.getElementById('go');
+    document.getElementById('force');
+function display(){
+    login.style.display = 'flex';
+}
+function hide(){
+    login.style.display = "none";
+}
+function go(){
+window.location = ('insude.html');
+}
+function err(){
+error.style.display = "flex";
+}
+function cancel(){
+    error.style.display = "none";
+}
+function forcelogin(){
+    login.style.display ="flex";
+}
+function changeLang() {
+
+    let lang = document.querySelector("select").value;
+
+    let links = document.querySelectorAll(".link");
+
+    let title = document.querySelector("#content h1");
+    let firstP = document.querySelectorAll("#content p")[0];
+    let secondP = document.querySelectorAll("#content p")[1];
+
+    let headings = document.querySelectorAll("#content h2");
+
+    switch(lang){
+
+        case "fr":
+
+            links[0].textContent = "Accueil";
+            links[1].textContent = "À propos";
+            links[2].textContent = "Contact";
+
+            title.innerHTML = "<u>Contactez-nous !</u>";
+
+            firstP.textContent =
+            "Si vous souhaitez me contacter, voici mes réseaux sociaux :";
+
+            secondP.textContent =
+            "Vous pouvez également me contacter via :";
+
+            headings[0].textContent = "Téléphone :";
+            headings[1].textContent = "Email :";
+
+        break;
+
+        case "kin":
+
+            links[0].textContent = "Ahabanza";
+            links[1].textContent = "Ibyanjye";
+            links[2].textContent = "Twandikire";
+
+            title.innerHTML = "<u>Twandikire!</u>";
+
+            firstP.textContent =
+            "Niba ushaka kundikira, dore imbuga nkoranyambaga zanjye:";
+
+            secondP.textContent =
+            "Ushobora kandi kunyandikira ukoresheje:";
+
+            headings[0].textContent = "Telefoni :";
+            headings[1].textContent = "Imeyili :";
+
+        break;
+
+        default:
+
+            links[0].textContent = "Home";
+            links[1].textContent = "About me";
+            links[2].textContent = "Contact me";
+
+            title.innerHTML = "<u>Contact us!</u>";
+
+            firstP.textContent =
+            "If you need to contact me here are my social medias:";
+
+            secondP.textContent =
+            "Contact me also on:";
+
+            headings[0].textContent = "Phone :";
+            headings[1].textContent = "Email :";
+    }
+}
+function updateTime() {
+    document.getElementById("date").textContent =
+        new Date().toLocaleString("en-RW", {
+            timeZone: "Africa/Kigali"
+        });
+}
+
+updateTime();
+setInterval(updateTime, 1000);
+</script>
+
+</html>
